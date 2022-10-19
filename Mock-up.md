@@ -1,11 +1,17 @@
-# Mock-up
+A Mock-up
 
 ## What's a mock-up ?
-The mock-up helps to imagine or to define the application.
-There are 4 types of mock-up : zoning, wireframe, mockup or the prototype. 
-However for the project, we are going to use the _zoning_ and the _wireframe_.
 
-## What's the zoning and the wireframe ?
-The _zoning_ helps to determinate where the zones or blocks (like footer, navbar, body...) are in the application without details. 
-Whereas the _wireframe_ is a fonctionnal mock-up with simple graphics.
+A mockup or mock-up is a visual representation of an application and helps to evaluate the design and functional elements from a user viewpoint.
+
+There are many types of mockup : 
+- zoning 
+- wireframe 
+- mockup 
+- prototype 
+
+But for the project, we are going to use the zoning and the wireframe.
+
+The _zoning_ is a rough plan and helps to determinate where the blocks of content (footer, navbar, body...) will be located in the application. 
+Whereas the _wireframe_ is a fonctionnal mock-up with little graphics or simple graphics.
 
