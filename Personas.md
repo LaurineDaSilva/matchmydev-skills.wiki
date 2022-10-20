@@ -58,6 +58,6 @@
 * To find developers with adequate skills
 
 **How the service responds to their needs**
-* To have an access at a list of the IT profiles to validate their self-assessments
+* To have an access at a list of the IT profiles
 * To have an access at all available projects
 * To validate the self-assessments from IT profiles
