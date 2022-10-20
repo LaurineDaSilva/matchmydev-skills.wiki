@@ -5,10 +5,10 @@
 
 > MatchMyDev is an application used to connect projects' managers and IT profiles working in the same company.  
 It will be helpful to the managers who need a precise set of skills for their upcoming or ongoing projects. 
-IT profiles benefit from it by discovering intern mobility possibilities. 
-MatchMyDev help the company to set up new projects easily and to prevent senior profiles turnovers.
+IT profiles benefit from it by discovering internal mobility opportunities. 
+MatchMyDev helps the company set up new projects easily and prevent senior profiles turnovers.
 
 ## The Skills service
 
-> In MatchMyDev, the IT profiles will provide informations about the skills of an individual as well as each skill level. Each skill level must be validated by a tech lead to ensure their accuracy.
-A project manager would be able to use skills as filters while searching through IT profiles.
+> In MatchMyDev, the IT profiles will provide information about the skills of an individual as well as each skill level. Each skill level must be validated by a tech lead to ensure their accuracy.
+Project managers will be able to use skills as filters when looking for IT profiles.
