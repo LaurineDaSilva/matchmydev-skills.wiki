@@ -19,10 +19,17 @@
 ## IT Profiles
 
 **Frustrations:**
+* The turn over rate and the Lack of internal mobility opportunities might indicate frustrations about their ability to learn new skills and about having their skills and their skill level acknowledged
 
 **Objectives:**
+* Have their skills and skill level acknowledged
+* Have the opportunity to learn new skills
+* Have the opportunity to perfect their skills
 
 **How the service responds to their needs**
+* The self-assessment feature allows developers to keep track of their current skills and skill level
+* The validation by tech leads feature and the recommandation by managers feature also allow developers to keep track of their skills and skill levels. It also allows developers to see their skills and skill level acknowledged
+* Searching projects by criteria allows developers to find projects involving technical skills they would like to perfect or to learn
 
 ## Human Resources
 
