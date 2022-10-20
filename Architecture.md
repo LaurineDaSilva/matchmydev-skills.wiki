@@ -8,7 +8,7 @@ The Skills service will have a multitier architecture.
 
 ### Presentation Tier
 
-The presentation tier is the **user interface**. It displays information to the user and collects information from the user, which it communicates to the other tiers.
+The presentation tier is the **user interface**. It displays information to the user and collects information from the user.
 
 ### Logic Tier
 
