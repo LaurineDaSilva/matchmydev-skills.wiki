@@ -1,5 +1,3 @@
-A Mock-up
-
 ## What's a mock-up ?
 
 A mockup or mock-up is a visual representation of an application and helps to evaluate the design and functional elements from a user viewpoint.
