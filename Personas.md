@@ -33,8 +33,6 @@
 
 ## Human Resources
 
-
-**How the service responds to their needs**
 **Frustrations:**
 * No visibility on the technical skills of the current IT profiles
 * High turnover rates among senior IT profiles
