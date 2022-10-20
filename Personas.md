@@ -48,15 +48,16 @@
 ## Tech Leads
 
 **Frustrations:**
-* To find developers with some skills
-* To evaluate the auto tests from IT profiles
-* To find and candidate at any projects
-* To be avalaible for starting a new project
+* To validate self-assessments from IT profiles
+* Cannot find the right developers for projects
+* Share the same frustrations as the IT profiles
 
 **Objectives:**
-* To access at a list of IT profiles and projects
-* To evaluate the auto test from IT profils
+* To access at a list of IT profiles and projects by skills
+* To find and candidate at any projects 
+* To find developers with adequate skills
 
 **How the service responds to their needs**
-* To access at a list of the IT profils for checking all of them and confirm the auto test
+* To access at a list of the IT profiles for checking all of them and confirm the auto test
 * To have an access at all available projects
+* To validate the self-assessments from IT profils
