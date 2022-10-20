@@ -19,7 +19,7 @@
 ## IT Profiles
 
 **Frustrations:**
-* The turn over rate and the Lack of internal mobility opportunities might indicate frustrations about their ability to learn new skills and about having their skills and their skill level acknowledged
+* The turn over rate and the lack of internal mobility opportunities might indicate frustrations about their ability to learn new skills and about having their skills and their skill level acknowledged
 
 **Objectives:**
 * Have their skills and skill level acknowledged
