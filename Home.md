@@ -3,7 +3,7 @@
 
 ## MatchMyDev
 
-> MatchMyDev is an application used to connect projects' managers and experienced IT profiles working in the same company.  
+> MatchMyDev is an application used to connect projects' managers and IT profiles working in the same company.  
 It will be helpful to the managers who need a precise set of skills for their upcoming or ongoing projects. 
 IT profiles benefit from it by discovering intern mobility possibilities. 
 MatchMyDev help the company to set up new projects easily and to prevent senior profiles turnovers.
