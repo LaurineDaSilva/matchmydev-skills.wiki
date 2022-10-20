@@ -33,11 +33,19 @@
 
 ## Human Resources
 
-**Frustrations:**
-
-**Objectives:**
 
 **How the service responds to their needs**
+**Frustrations:**
+* No visibility on the technical skills of the current IT profiles
+* High turnover rates among senior IT profiles
+
+**Objectives:**
+* Reduce new hiring needs
+* Keep senior IT profiles in the company
+
+**How the service responds to their needs**
+* Provide an IT profiles skills and their level
+* Skills validation ensure their accuracy
 
 ## Tech Leads
 
