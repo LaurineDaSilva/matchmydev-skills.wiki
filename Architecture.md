@@ -4,7 +4,7 @@ The Skills service will have a multilayer architecture.
 
 ## A Three-layer Architecture
 
-![three-layer-architecture](https://user-images.githubusercontent.com/107263089/196725851-cc81420d-f9e7-4cb5-a308-513ba2c068c6.jpg)
+![three-layer-architecture](https://user-images.githubusercontent.com/107263089/197194002-cd466244-7c87-4458-8e8e-7048c5d5d5c2.jpg)
 
 ### Presentation Layer
 
