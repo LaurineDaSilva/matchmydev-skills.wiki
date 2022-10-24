@@ -8,6 +8,8 @@
 
 ## __Scrum Artifacts__
 
+> ### Product Backlog
+
 ## __Main Scrum roles__
 > ### Product Owner
 
@@ -23,3 +25,9 @@
 
 
 ## __Scrum Rituals__
+
+> ### Daily meeting
+
+> ### Sprint Review
+
+> ### Sprint Retrospective
