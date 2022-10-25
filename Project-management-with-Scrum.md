@@ -9,7 +9,7 @@
 ## __Scrum Artifacts__
 
 > ### Product Backlog
-The Product Backlog is list of expected functionalities(user stories) expected in the product. The list is ordered according to the main priorities. It is meant to be adapted during the process according to the diverse feedbacks
+The Product Backlog is list of expected functionalities(user stories) expected in the product. The list is ordered according to the main priorities. It is meant to be adapted by the PO during the projet following  feedback of the stakeholders.
 
 > ### Sprint Backlog
 The Sprint Backlog is a list of tasks in process or to be done on a period (sprint) in order to be able to deliver the increment on time.
@@ -27,7 +27,7 @@ The Product Owner (PO) is a key role in every Scrum team. They have the followin
 * adapt the scrum process according to the feedback received from the stakeholders and the development team in order to produce more value
 
 > ### Scrum Master
-The Scrum Master must ensure a Scrum team is operating as well as possible according to the Scrum values. The Scrum master has the following responsibilities:
+The Scrum Master (SM) must ensure a Scrum team is operating as well as possible according to the Scrum values. The Scrum master has the following responsibilities:
 *  assure that planning and daily meetings are happening and successful
 *  pilot retrospective reviews
 *  keep track on the team atmosphere and manage obstacles that can arise while they are working 
@@ -53,3 +53,4 @@ At the end of each sprint, the entire team attend a sprint review meeting. All t
 The development team get useful feedback from the Product Owner and/or the stakeholders. This will be used to adapt the product backlog and be worked on in the following sprints.
 
 > ### Sprint Retrospective
+While the Sprint Review is focused on product development, the Sprint Retrospective is focus on improving the process. The Sprint Retrospective is held after each sprint and happens at last. During this meeting, the SM
