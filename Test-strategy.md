@@ -21,6 +21,3 @@ test is validated.
 ELSE
 there is an error: need for investigation.
 
-
- with data in enter, a waiting result and a obtained result.
-
