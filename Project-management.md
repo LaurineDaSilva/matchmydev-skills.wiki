@@ -64,5 +64,5 @@ During this meeting, the SM invite the team members to express the dysfunctions 
 ## Git
 > Git is a decentralized version control system. We are using it on this project for the following reasons:
 > * every developer knows what the others are working on
-> * there are no conflicts between functionalities as they are worked on separately.
-> * every developer keeps an up-to-date version of the project, to test and implement their functionalities
+> * there are no conflicts between functionalities as they are worked on separately
+> * every developer keeps an up-to-date version of the project, to test and implement their assigned functionalities
