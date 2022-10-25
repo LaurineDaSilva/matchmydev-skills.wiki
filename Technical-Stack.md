@@ -1,12 +1,12 @@
 A _technical stack_ is a collection of tools, frameworks or programming languages which help to develop, to deliver or to maintain a project. 
 
-For Matchmydev, we are going to use three front-end technical stack :
+For Matchmydev, we are going to use three front-end technicals stack :
 
 * HTML (HyperText Markup Language)
 * CSS (Cascading Style Sheets)
 * Bootstrap (CSS framework)
 
-Why these choices ?
+Why using these three front-end technicals stack ?
 
 _HTML_  is a language that is used to structure a web page and its content.
 
