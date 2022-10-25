@@ -16,8 +16,4 @@ _How to build a test UAT ?_
 * a waiting result
 * an obtained result
 
-IF the expected outcome happens THEN 
-test is validated. 
-ELSE
-there is an error: need for investigation.
-
+=> IF the category name is defined THEN you can submit ELSE "You have to complete the category name"
