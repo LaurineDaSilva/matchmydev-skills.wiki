@@ -9,15 +9,22 @@
 ## __Scrum Artifacts__
 
 > ### Product Backlog
+The Product Backlog is list of expected functionalities(user stories) expected in the product. The list is ordered according to the main priorities. It is meant to be adapted during the process according to the diverse feedbacks
 
-> ### sprint Backlog
+> ### Sprint Backlog
+The Sprint Backlog is a list of tasks in process or to be done on a period (sprint) in order to be able to deliver the increment on time.
+The tasks are determined 
 
 > ### Increment
 
 ## __Main Scrum roles__
 > ### Product Owner
 
-
+The Product Owner (PO) is a key role in every Scrum team. They have the following responsibilities :
+* Translating the stakeholders needs into features and user stories that the development team will work with
+* managing the product backlog
+* ensuring each item is clearly described to the team and prioritize which issues must be worked on first
+* adapt the scrum process according to the feedback received from the stakeholders and the development team in order to produce more value
 
 > ### Scrum Master
 The Scrum Master must ensure a Scrum team is operating as well as possible according to the Scrum values. The Scrum master has the following responsibilities:
