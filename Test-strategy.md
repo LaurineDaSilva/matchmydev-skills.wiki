@@ -16,4 +16,4 @@ _How to build a test UAT ?_
 * a waiting result
 * an obtained result
 
-=> IF the category name is defined THEN you can submit ELSE "You have to complete the category name"
+=> IF the category name is defined; THEN you can submit; ELSE "You have to complete the category name"
