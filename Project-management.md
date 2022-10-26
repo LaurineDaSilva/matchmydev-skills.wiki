@@ -14,11 +14,16 @@
 > The Product Backlog is list of expected functionalities(user stories) expected in the product. The list is ordered according to the main priorities. It is meant to be adapted by the PO during the projet following  feedback of the stakeholders.
 
 ### Sprint Backlog
->The Sprint Backlog is a list of tasks in process or to be done on a period (sprint) in order to be able to deliver the increment on time.
-The tasks are determined 
+>The Sprint Backlog is the part of the product backlog that the team will work on during the sprint. It is broken down into a list of tasks in process or to be done in order to be able to deliver the increment on time. 
+The sprint backlog is often presented as a task board with the following columns:
+> * To-Do
+> * Doing
+> * To Verify
+> * Done
 
-### Increment
-> 
+### Product Increment
+> The Product Increment is the sum of all the Product Backlog items completed during a Sprint and all the previous ones. Working by increment assures that the team works  towards bringing value to the product at each Sprint. 
+A Product Increment must be potentially releasable, if it meets the team's agreed upon "Definition of Done". The latest is a list of conditions that must be met to successfully make a product increment complete.
 
 ## __Main Scrum roles__
 
