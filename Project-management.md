@@ -3,6 +3,7 @@
 ## __What is Scrum ?__
 
 > Scrum is a framework for project management based on iterative and incremental processes. It is a specific set of roles, artefacts and rituals used to implement projects based on the Agile development methodology. 
+![Scrum process schema](https://www.jolipixel.fr/wp-content/uploads/2020/04/SCRUM-2.jpg)
 
 ## __Why do we use Scrum ?__
 
