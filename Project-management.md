@@ -79,3 +79,4 @@ We have been using GitHub as a project management tool for the following reasons
 * It is a platform where we can store our shared remote repository. It is accessible to all the team members.
 * We use the projects section, where we can create boards. Those boards help us manage our tasks and keep track of what each of the team members are currently working on. 
 * We use the wiki section to create and manage the documentation about the MatchMyDev Skills Service.
+* We link a commit to the related task issue by starting the commit message by the issue identifier. Exemple : git commit -m "#3 Added a form"
