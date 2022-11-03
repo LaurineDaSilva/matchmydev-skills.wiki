@@ -21,7 +21,12 @@ In the Skills service, we'll handle this error with an error message and a link 
 
 This error means that the server understands the request but refuses to authorize it. Re-authenticating doesn't solve the issue. 
 
-In the Skills service, we'll handle this error with an error message and a link redirecting to the homepage.
+We'll handle this error with an error message and a link redirecting to the homepage.
 
 ## Error 404 - Not Found
+
+This error means the server cannot find the requested resource. 
+
+We'll handle this error with an error message and a link redirecting to the homepage.
+
 ## Error 500 - Internal Server Error
