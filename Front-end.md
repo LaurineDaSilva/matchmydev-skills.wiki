@@ -15,8 +15,13 @@ This approach will also make i18n easier. For instance we will have one JSON fil
 
 This error means the client's request cannot be completed because the client lacks valid authentication credentials for the requested resource.
 
-In the Skills service, we'll handle this error with an error message and a link redirecting to the Authentication service.
+In the Skills service, we'll handle this error with an error message and a link redirecting to the Authentication service and a link redirecting to the homepage.
 
 ## Error 403 - Forbidden
+
+This error means that the server understands the request but refuses to authorize it. Re-authenticating doesn't solve the issue. 
+
+In the Skills service, we'll handle this error with an error message and a link redirecting to the homepage.
+
 ## Error 404 - Not Found
 ## Error 500 - Internal Server Error
