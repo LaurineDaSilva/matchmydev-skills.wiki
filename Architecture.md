@@ -21,7 +21,7 @@ The data Layer is where **information is stored and retrieved**.
 
 ## A Single Page Application
 
-The Skills Service of matchmydev will be a SPA. 
+The Skills service of matchmydev will be a SPA. 
 
 It means it will have only one HTML file, which will hold the app skeleton, components, and a routing system.
 We chose the SPA format for the Skills service because it corresponds better to the users' needs. Indeed, to create new categories or new skill categories, the users will want the page to load rapidly and to access easily to the different features. On the developers' end, the SPA format has the advantage of being simple to maintain.
