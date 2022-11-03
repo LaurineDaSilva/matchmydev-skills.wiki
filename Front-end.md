@@ -10,3 +10,8 @@ Indeed, we will have a specific JSON file in which we will find all our labels. 
 This approach will also make i18n easier. For instance we will have one JSON file per supported language, which will help for the traduction of the app depending on the user's browser.
 
 # Error Handling
+
+## Error 401 - Unauthorized
+## Error 403 - Forbidden
+## Error 404 - Not Found
+## Error 500 - Internal Server Error
