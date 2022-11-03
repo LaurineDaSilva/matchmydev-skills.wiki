@@ -1,6 +1,6 @@
 # Front-end Structure
 
-As the service is single page, it will have only one HTML file, named index.html.
+As the Skills service is a [SPA](https://github.com/LaurineDaSilva/matchmydev-skills/wiki/Architecture#a-single-page-application), it will have only one HTML file, named index.html.
 The app will have several components written in JavaScript and CSS, as well as a routing system which will allow the rendering of the desired components.
 
 Strings will be externalized, which means that they will not be hard coded in the HTML file, but will be rendered through JavaScript files and/or accessed from a JSON file. It will allow the app to be dynamic and it will improve the maintainability of the service. 
