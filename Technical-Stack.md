@@ -5,6 +5,7 @@ For MatchmyDev, we are going to use three front-end technicals stack :
 * HTML (HyperText Markup Language)
 * CSS (Cascading Style Sheets)
 * Bootstrap (CSS framework)
+* JavaScript
 
 Why using these three front-end technicals stack ?
 
