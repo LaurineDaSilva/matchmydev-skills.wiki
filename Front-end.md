@@ -8,3 +8,5 @@ Strings will be externalized, which means that they will not be hard coded in th
 Indeed, we will have a specific JSON file in which we will find all our labels. This will help us because when one label needs to be changed, we'll be able to look for it in a single file instead of many.
 
 This approach will also make i18n easier. For instance we will have one JSON file per supported language, which will help for the traduction of the app depending on the user's browser.
+
+# Error Handling
