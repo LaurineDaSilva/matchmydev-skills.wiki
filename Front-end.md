@@ -30,3 +30,7 @@ This error means the server cannot find the requested resource.
 We'll handle this error with an error message and a link redirecting to the homepage.
 
 ## Error 500 - Internal Server Error
+
+This error means that the server encountered an unexpected issue and cannot fulfill the request.
+
+We'll handle this error with an error message and a link redirecting to the homepage.
