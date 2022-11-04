@@ -5,6 +5,8 @@
 A _technical stack_ is a collection of tools, frameworks or programming languages which help to develop, to deliver or to maintain a project. 
 
 ## MatchmyDev's technical stack
+
+### Front-end
  
 For MatchmyDev, we are going to use three front-end technicals stack :
 
