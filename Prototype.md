@@ -1,4 +1,4 @@
-A prototype is a model of a product that focuses on functionality, which gives your stakeholders a taste of the final version and to check that the design is useable.
+A prototype is a model of a product that focuses on functionality, which gives your stakeholders a taste of the final version and allows them to check that the design is usable.
 
 Objectives:
 * To see the validation and the navigation
