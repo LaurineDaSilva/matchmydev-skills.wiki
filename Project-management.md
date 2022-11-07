@@ -44,7 +44,7 @@ The Scrum Master (SM) must ensure a Scrum team is operating as well as possible 
 
 ### Development Team
 The development team is comprised of all the professionals working on completing the tasks in the Scrum Sprint. They can be programmers, designers, writers, data analysts or any other roles needed.
-The development team participate in sprint planning with estimating their tasks.
+The development team participates in sprint planning by estimating the complexity of their tasks.
 They also give some feedback, so the product or the processes can be improved.
 
 ## __Scrum Rituals__
