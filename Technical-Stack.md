@@ -15,7 +15,7 @@ In MatchmyDev, we are going to use three front-end technicals stack :
 * Bootstrap (CSS framework)
 * JavaScript
 
-Why using these three front-end technicals stack ?
+We use these three front-end technical stacks because:
 
 * _HTML_  is a language that is used to structure a web page and its content.
 
