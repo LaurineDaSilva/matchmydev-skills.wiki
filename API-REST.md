@@ -6,8 +6,8 @@ It is a software intermediary that allows two applications to communicate to eac
 
 It is a software architecture that imposes conditions on how an API should work. It works on the client-server relation.
 
-REST API uses the HTTP protocol = "The client asks a resource with the GET method and the server will send a response.
-This response can be in severals formats as XML, HTML, YAML, JSON....
+REST API uses the HTTP protocol = The client asks for a resource with the GET method and the server sends a response.
+This response can be in severals formats such as XML, HTML, YAML, JSON....
 
 # JSON
 The JSON format is become the most format used because it is a lightweight data-interchange format.
