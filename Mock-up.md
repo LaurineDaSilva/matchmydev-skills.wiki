@@ -10,8 +10,7 @@ There are many types of mockup :
 
 But for the project, we are going to use the zoning and the wireframe.
 
-The _zoning_ is a rough plan and helps to determinate where the blocks of content (footer, navbar, body...) will be located in the application. 
-Whereas the _wireframe_ is a fonctionnal mock-up with little graphics or simple graphics.
+The _zoning_ is a rough plan that helps to determinate where the blocks of content (footer, navbar, body...) will be located in the application, while the _wireframe_ is a fonctionnal mock-up with little graphics or simple graphics.
 
 ## A graphic chart
 
