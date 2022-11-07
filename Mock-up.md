@@ -57,8 +57,13 @@ Source Sans Pro Family:
 
 ### Logo and icons:
 
-* Plain text logo:
-- "matchmydev", no capitalization, no space between words
-- Source Code Pro Semibold (600)
-- If light background: "match" and "dev"'s font color is **black**, "my" is **red**
-- If black background: "match" and "dev"'s font color is **white**, "my" is **red**
+* **Plain text logo:**
+> - "matchmydev", no capitalization, no space between words
+> - Source Code Pro Semibold (600)
+> - If light background: "match" and "dev"'s font color is **black**, "my" is **red**
+> - If black background: "match" and "dev"'s font color is **white**, "my" is **red**
+
+* **Favicon:**
+> - "m" in red
+
+* **Bootstrap icons**
