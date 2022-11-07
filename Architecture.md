@@ -17,7 +17,7 @@ This is where **data is processed.**
 
 ### Data Layer
 
-The data Layer is where **information is stored and retrieved**.
+The data layer is where **information is stored and retrieved**.
 
 ## A Single Page Application
 
