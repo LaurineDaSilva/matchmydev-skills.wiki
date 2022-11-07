@@ -8,7 +8,7 @@ A _technical stack_ is a collection of tools, frameworks or programming language
 
 ### Front-end
  
-For MatchmyDev, we are going to use three front-end technicals stack :
+In MatchmyDev, we are going to use three front-end technicals stack :
 
 * HTML (HyperText Markup Language)
 * CSS (Cascading Style Sheets)
