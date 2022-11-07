@@ -64,6 +64,6 @@ Source Sans Pro Family:
 > - If black background: "match" and "dev"'s font color is **white**, "my" is **red**
 
 * **Favicon:**
-> - "m" in red
+> - "m" in red, Source Code Pro Semibold (600)
 
 * **Bootstrap icons**
