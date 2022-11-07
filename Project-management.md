@@ -62,7 +62,7 @@ At the end of each sprint, the entire team attend a sprint review meeting. All t
 The development team gets useful feedback from the Product Owner and/or the stakeholders. This will be used to adapt the product backlog and be worked on in the following sprints.
 
 ### Sprint Retrospective
-While the Sprint Review is focused on product development, the Sprint Retrospective is focus on improving the process. The Sprint Retrospective is held after each sprint and happens after the sprint review. 
+While the Sprint Review is focused on product development, the Sprint Retrospective is focused on improving the process. The Sprint Retrospective is held after each sprint and happens after the sprint review. 
 During this meeting, the SM invite the team members to express the dysfunctions observed during the sprint.
 
 # 2. Management tools
