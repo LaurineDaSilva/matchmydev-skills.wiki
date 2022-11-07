@@ -12,7 +12,7 @@ We choose SCRUM because it is designed to satisfy the client's need through an e
 ## __Scrum Artifacts__
 
 ### Product Backlog
-The Product Backlog is a list of expected functionalities(user stories) expected in the product. The list is ordered according to the main priorities. It is meant to be adapted by the PO during the projet following  feedback of the stakeholders.
+The Product Backlog is a list of functionalities (user stories) expected in the product. The list is ordered according to the main priorities. It is meant to be adapted by the PO during the projet following  feedback of the stakeholders.
 
 ### Sprint Backlog
 >The Sprint Backlog is the part of the product backlog that the team will work on during the sprint. It is broken down into a list of tasks in process or to be done in order to be able to deliver the increment on time. 
