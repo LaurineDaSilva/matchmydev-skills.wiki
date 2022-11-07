@@ -2,7 +2,7 @@
 
 * It is a way to organize our code.
 
-* A module export and import itself. 
+* A module exports itself and import other modules. 
 
 * It is the way to use several composants where we want.
 
