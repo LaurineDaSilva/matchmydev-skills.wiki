@@ -13,10 +13,9 @@
 ## Creation of skills (temporary, waiting on PO approuval)
 
 <kbd>
-<img src="https://user-images.githubusercontent.com/75378743/199999676-b27186e9-d978-4d6c-b755-c910fbdcc63a.png" width="800px" height="450px" />
+<img src="https://user-images.githubusercontent.com/75378743/200289783-6a810906-b782-4fa3-822a-df920c962d26.png" width="800px" height="450px" />
 </kbd>
 
 <kbd>
-<img src="https://user-images.githubusercontent.com/75378743/199999330-3484f122-224c-4d00-9780-7d7b5675ae0c.png" width="280px" height="498px" />
+<img src="https://user-images.githubusercontent.com/75378743/200289631-bfe5e664-51f5-46ca-bc43-e8383ba88523.png" width="280px" height="498px" />
 </kbd>
-
