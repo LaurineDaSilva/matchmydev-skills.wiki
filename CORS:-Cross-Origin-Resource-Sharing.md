@@ -12,5 +12,7 @@ ATTENTION: il s'agit d'un concept de sécurité mais cela ne sécurise en rien l
 * patterns =  /**
 * origin(s)
 
+liens: https://www.baeldung.com/spring-cors
+
 
 
