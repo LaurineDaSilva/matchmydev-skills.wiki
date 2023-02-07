@@ -1,4 +1,6 @@
-Requêtes cors effectuées par les navigateurs.
+# CORS: Cross Origin Resource Sharing
+
+=> Requêtes cors effectuées par les navigateurs.
 
 ![image](https://user-images.githubusercontent.com/88188227/217075580-a9a0dcba-b2a1-4ddb-a497-931c1f41151a.png)
 
