@@ -2,46 +2,43 @@
 
 1. How to factorize the ID mapping ?
 
-=> It is not the Java responsability to assigne the ID but it is the database.
+=> It is not the Java's responsability to assigne the ID but it is the database.
 
+* **Process**:
+> In the **package Entity**, create an _Abstract class_ named _AbstractEntity_ (name by Convention)
 
-* Procédure:
-> Dans les entités, disparition de l'ID et des getters/setters
+> In the **entities**, delete ID and des getters/setters **and** add an _extends AbstractEntity_ in order to link the entities and the AbsctractEntity file
 
-> Création d'une classe avec _extends AbstractEntity_ (nom par convention)
+> Add a _@MappedSuperClass_ annotation  which contains some mappings elements
 
-> Ajout de l'annotation @MappedSuperClass qui contient des éléments de mapping
+* **Why to extend**  ? 
+> It allows to factorize the code in the parent classes and benefits from an already existing implementation.
 
-* Pourquoi l'héritage ? 
-> Il permet de factoriser du code dans les classes parents et bénéficier d'une implémentation déjà existante. 
+> It is about specializing a behavior by redefining a method.
 
-> Il s'agit de spécialiser un comportement en redéfinissant une méthode.
+* **Abstract class cannot be directly instantiated**.
 
-* Classe abstraite ne peut pas être directement instanciée
+* **Domains/business objects = abstraction/simplification of reality**
 
-* Domaines/objets métiers = abstraction/simplification de la réalité
+2. Visibility level in Java
 
-2. Niveau de visibilité en Java
+=> _4 visibilities level_ in Java but **3 keys words**
+* **package visible = no keyword = package default** -> allows a variable or method to be seen by all methods of a class or other classes that are part of the same package
+* **public** -> access from anywhere in the app
+* **private** -> access inside the class
+* **protected** -> (à définir par Frank)
 
-=> _4 niveaux de visibilités_ en Java mais 3 mots clés
-* package visible = no keyword = package default -> permet à une variable ou à une méthode d'être vue par toutes les méthodes d'une classe ou d'autres classes faisant partie du même package
-* public -> accessible depuis n'importe où dans l'application
-* private -> accessible à l'intérieur de la classe
-* protected -> (à définir par Frank)
+With the **package visible** no more to have a **setId**
 
-Avec le **package visible** plus besoin d'avoir un **setId**
+It is the database which deal with the next ID's value.
 
-C'est la base de données qui doit s'occuper de la valeur du prochain ID.
+**What to do with the setId**?
+1. _Wrong practice_: delete or do not put the **setId** in the class. Howerver, if someone does not know the process, he could add a **setId** which will cause errors in the application.
 
-Que faire du **setId**?
-1. _Mauvais pratique_: supprimer ou ne pas mettre le **setId**. En revanche, si une autre personne ne connaît pas cette procédure, il pourrait ajouter le **setId** ce qui engendra des erreurs dans l'application.
+2. _Best practice_: add the method but do not make it accessible by putting an @SuppressWarnings("Unused") annotation + add a comment like **//prevent from accidental assignment (set by DB)**
 
-2. _Bonne pratique_: ajouter la méthode, la déclarer mais ne pas la rendre accessible en la mettant en privée + ajout d'un commentaire comme **//prevent from accidental assignment (set by DB)**
-
-******* Le commentaire ajoute une plus value.
-
-**ATTENTION**: l'approche de factoriser le mapping de l'ID dans une classe abstraite
-* ne se fait pas par défaut
-* ne se fait pas dans tous les projets
-* nécessite une justification
+**BE CAREFUL**: this process to factorize the mapping ID is
+* not by default
+* not for all projects
+* because we have an explainantion
 
