@@ -1,8 +1,9 @@
-# Factoriser le mapping de l'ID
+# Factorize a ID mapping
 
-1. Comment factoriser le mapping de l'ID ?
+1. How to factorize the ID mapping ?
 
-=> Ce n'est pas la responsabilité de Java d'assigner l'ID mais la base de données.
+=> It is not the Java responsability to assigne the ID but it is the database.
+
 
 * Procédure:
 > Dans les entités, disparition de l'ID et des getters/setters
