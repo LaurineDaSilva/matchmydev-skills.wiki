@@ -9,6 +9,7 @@ BE CAREFUL: it is a security concept **BUT** it does not protect any intrusions 
 1. Create a **Configuration package**
 2. Create a **WebConfig** Class (Config: name by convention but you can named WebConfiguration) and implement **WebMvcConfigurer**
 3. Create a **addCorsMappings()** method  and add a **@Configuration** annotation 
+4. Delete @CrossMapping in Controller files
 
 * methods = 5 verbs Rest
 * patterns =  /**
