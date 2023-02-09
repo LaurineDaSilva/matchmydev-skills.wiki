@@ -34,3 +34,41 @@ We'll handle this error with an error message and a link redirecting to the home
 This error means that the server encountered an unexpected issue and cannot fulfill the request.
 
 We'll handle this error with an error message and a link redirecting to the homepage.
+
+# Axios
+
+Axios allows us to do HTTP requests. It has shortened functions for GET, PUT etc compared to Fetch.
+
+Axios's base url is set with only one environment variable for the whole application. It means we don't need to duplicate this piece of code, we can stay DRY.
+
+Another benefit is that we write much less code.
+
+Axios is not framework-dependant, it can be used with VueJS, Angular, React..
+
+## Setting up environment variables for Axios
+
+We export the Axios instance so that it can be used throughout the app, with globalProperties:
+
+_app.config.globalProperties.$axios = _instance__
+
+We also need to set the base URL for the HTTP requests made with Axios. 
+
+# Plugins
+
+Plugins are self-contained code that usually add app-level functionality to Vue.
+
+`You implement a plugin by doing:`
+
+`import { createApp } from 'vue'`
+
+`const app = createApp({})`
+
+`app.use(myPlugin, {`
+  `/* optional options */`
+`})`
+
+We use plugins to extract functionalities from the main code. For instance, the configuration of Axios.
+
+
+
+
