@@ -1,21 +1,24 @@
 # Technical stack
 
-## What is a technical stack?
+## A Single Page Application
 
-A _technical stack_ is a collection of tools, frameworks or programming languages which help to develop, to deliver or to maintain a project. 
+The Skills service of MatchmyDev is a SPA, even though the whole MatchmyDev app is a MPA. Read more about this choice and why we chose this format [here](https://github.com/LaurineDaSilva/matchmydev-skills/wiki/Architecture#a-single-page-application).
 
 ## MatchmyDev's technical stack
 
+A _technical stack_ is a collection of tools, frameworks or programming languages which help to develop, to deliver or to maintain a project. 
+
 ### Front-end
  
-In MatchmyDev, we are going to use three front-end technicals stack :
+In MatchmyDev, we are going to use front-end technical stack :
 
 * HTML (HyperText Markup Language)
 * CSS (Cascading Style Sheets)
 * Bootstrap (CSS framework)
 * JavaScript
+* Vue.js
 
-We use these three front-end technical stacks because:
+We use these front-end technical stacks because:
 
 * _HTML_  is a language that is used to structure a web page and its content.
 
@@ -25,6 +28,6 @@ We use these three front-end technical stacks because:
 
 * _JavaScript_ is an object-oriented programming language usually used to create dynamic and interactive web content.
 
-## A Single Page Application
+* _Vuejs_ is a  an open-source JavaScript framework for building user interfaces and single-page applications.
 
-The Skills service of MatchmyDev is a SPA, even though the whole MatchmyDev app is a MPA. Read more about this choice and why we chose this format [here](https://github.com/LaurineDaSilva/matchmydev-skills/wiki/Architecture#a-single-page-application).
+
