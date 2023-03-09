@@ -8,4 +8,4 @@
 
 * The module defines a namespace. If there are similare names in differents modules, we can use them without conflicts.
 
-* For example, if there are lots of functions in a module, we can select the fragments what we want to use.
+* For example, if there are lots of functions in a module, we can select the fragments that we want to use.
